@@ -1,10 +1,12 @@
 # Split Tender
 
-![Package logo](vendor/split_tender/assets/logo.png)
+![African spoonbill](vendor/split_tender/assets/logo.png)
 
 Collect installments in minor units and prevent capture above the outstanding order balance.
 
-Commerce and fulfillment · framework · 0.1.1
+Commerce and fulfillment · framework · 0.1.2
+
+Framework bird: African spoonbill.
 
 ## Drive the workflow
 
@@ -36,10 +38,10 @@ Run `blyxc native-run main.blyx` to reproduce `expected.txt`. Run `blyxc native-
 ## Try the published project
 
 ```sh
-nest demo split_tender@0.1.1
+nest demo split_tender@0.1.2
 blyxc native-run split_tender-demo/main.blyx
 ```
 
-Install with `nest add split_tender@0.1.1` and import `vendor::split_tender::split_tender`.
+Install with `nest add split_tender@0.1.2` and import `vendor::split_tender::split_tender`.
 
 Maintained by Rahul Chaube. [Blyx](https://www.blyx-lang.space) · [GitHub](https://github.com/Rahulchaube1) · [LinkedIn](https://www.linkedin.com/in/rahulchaube1) · [Sponsor](https://github.com/sponsors/Rahulchaube1)

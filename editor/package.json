@@ -2,7 +2,7 @@
   "name": "blyx-split-tender",
   "displayName": "Split Tender for Blyx",
   "publisher": "RahulChaube",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Collect installments in minor units and prevent capture above the outstanding order balance.",
   "license": "MIT",
   "engines": {
