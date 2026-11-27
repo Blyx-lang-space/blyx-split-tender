@@ -1,0 +1,27 @@
+{
+  "split_tender_start": {
+    "prefix": "split_tender_start",
+    "body": "split_tender_start()",
+    "description": "Split Tender \u00b7 Collect installments in minor units and prevent capture above the outstanding order balance."
+  },
+  "split_tender_step": {
+    "prefix": "split_tender_step",
+    "body": "split_tender_step(${1:snapshot}, ${2:event}, ${3:value})",
+    "description": "Split Tender \u00b7 Collect installments in minor units and prevent capture above the outstanding order balance."
+  },
+  "split_tender_command": {
+    "prefix": "split_tender_command",
+    "body": "split_tender_command(${1:snapshot})",
+    "description": "Split Tender \u00b7 Collect installments in minor units and prevent capture above the outstanding order balance."
+  },
+  "split_tender_replay": {
+    "prefix": "split_tender_replay",
+    "body": "split_tender_replay(${1:events}, ${2:values})",
+    "description": "Split Tender \u00b7 Collect installments in minor units and prevent capture above the outstanding order balance."
+  },
+  "Import split_tender": {
+    "prefix": "use_split_tender",
+    "body": "use vendor::split_tender::split_tender;",
+    "description": "Import the installed Split Tender module"
+  }
+}

@@ -1,0 +1,12 @@
+request_payment
+apply_installment
+reject
+close_invoice
+0
+reject
+0
+close_invoice
+true
+true
+true
+true
