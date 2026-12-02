@@ -2,7 +2,7 @@
 
 Collect installments in minor units and prevent capture above the outstanding order balance.
 
-Commerce and fulfillment · framework · 0.1.2
+Commerce and fulfillment · framework · 0.1.3
 
 Framework bird: African spoonbill.
 
@@ -39,3 +39,20 @@ blyxc native-run split_tender-demo/main.blyx
 Install with `nest add split_tender@0.1.2` and import `vendor::split_tender::split_tender`.
 
 Maintained by Rahul Chaube. [Blyx](https://www.blyx-lang.space) · [GitHub](https://github.com/Rahulchaube1) · [LinkedIn](https://www.linkedin.com/in/rahulchaube1) · [Sponsor](https://github.com/sponsors/Rahulchaube1)
+
+<!-- blyx-installation-check -->
+## Check the installation
+
+After extracting the Nest archive, run this command from the directory containing `vendor/`. The check uses the Blyx 0.2.3 general native toolchain.
+
+```sh
+blyxc native-run vendor/split_tender/verify_install.blyx
+```
+
+On success it prints `split_tender: installation checks passed` and exits with status 0. A failure prints its check number and description on standard error and exits with status 1. The cases exercise the package's state transitions, rejected inputs and replay.
+
+To call the 12 checks from your own Blyx test program, import `vendor::split_tender::verification` and call `split_tender_verify_install()`. The function returns zero on success or the first failed check number. Pass the number to `split_tender_check_name(code)` to retrieve the description.
+
+The [Blyx framework editor source](https://github.com/Rahulchaube1/blyxxxx/tree/framework-editors-2026.12/editors/frameworks) also documents the editor editions.
+
+<!-- /blyx-installation-check -->
