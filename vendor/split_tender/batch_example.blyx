@@ -1,0 +1,13 @@
+use std::cli;
+use split_tender;
+use batch;
+
+fn main() {
+    let first = split_tender_replay_chunk(split_tender_start(), args_push(args_push(args_new(), "invoice"), "unrecognized"), [100.0, 0]);
+    let checkpoint = split_tender_resume(first);
+    let tail = split_tender_replay_chunk(checkpoint, args_push(args_push(args_new(), "pay"), "pay"), [30.0, 70.0]);
+    println!("Accepted events before retry");
+    println!(at(first, 1));
+    println!(split_tender_command(checkpoint));
+    println!(split_tender_command(split_tender_resume(tail)));
+}
