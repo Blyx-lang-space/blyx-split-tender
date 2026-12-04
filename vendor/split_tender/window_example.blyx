@@ -1,0 +1,16 @@
+use std::cli;
+use window;
+use split_tender;
+
+fn main() {
+    let initial = split_tender_cursor();
+    let first = split_tender_replay_window(initial, 0, args_push(args_new(), "invoice"), [100.0]);
+    let remaining = args_push(args_push(args_push(args_new(), "invoice"), "pay"), "pay");
+    let values = [100.0, 30.0, 70.0];
+    let finished = split_tender_replay_window(first, 0, remaining, values);
+    let repeated = split_tender_replay_window(finished, 0, remaining, values);
+    println!(at(first, 1));
+    println!(at(finished, 1));
+    println!(at(repeated, 1));
+    println!(split_tender_command([at(repeated, 2), at(repeated, 3), at(repeated, 4)]));
+}
